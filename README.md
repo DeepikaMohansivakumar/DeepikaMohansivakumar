@@ -1,410 +1,91 @@
-<div align="center">
+# Hi, I'm Deepika Mohansivakumar 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=7C3AED&text=Deepika%20Mohansivakumar&fontColor=ffffff&fontSize=42&fontAlignY=38&animation=fadeIn"/>
+### Software Developer | AI & Machine Learning
 
-<br>
+I enjoy building practical software solutions that combine problem-solving, intelligent systems and full-stack development.
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1500&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Technology+that+Creates+Impact"/>
+I'm passionate about exploring new technologies, developing real-world applications and continuously strengthening my engineering skills.
 
-<br><br>
-
-<a href="https://deepika-mohansivakumar-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-7C3AED?style=for-the-badge"/>
-</a>
-
-<a href="https://leetcode.com/u/Deepika_Mohansivakumar/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="mailto:deepika.mohansivakumar2006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+[**Portfolio**](https://deepika-mohansivakumar-portfolio.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/deepika-mohansivakumar/) · [**GitHub**](https://github.com/DeepikaMohansivakumar)
 
 ---
 
-# 👋 Hi, I'm Deepika
+## 👩‍💻 About Me
 
-<img align="right" width="330" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
-
-I'm a **Software Engineering aspirant** with a strong interest in **Artificial Intelligence, Machine Learning, and Full Stack Development**.
-
-I enjoy building applications that solve real-world problems and continuously improving my technical skills through hands-on projects.
-
-### 🌱 Currently
-
-- 🚀 Learning **Java DSA**
-- ⚛️ Exploring **React & Spring Boot**
-- 🤖 Building AI-powered applications
-- 💼 Preparing for **2027 Software Engineering Internships**
-
-<br>
+- 🎓 B.E. Computer Science & Engineering (AI & ML), Paavai Engineering College.
+- 📚 Academic Topper | CGPA: **9.20**
+- 💻 Interested in Software Development, AI/ML and Full-Stack Engineering.
+- 🧠 Enjoy solving problems and building practical applications.
+- 🌱 Continuously learning and exploring new technologies.
+- 🤝 Open to internship opportunities, collaborations and meaningful projects.
 
 ---
 
-# 📊 Developer Dashboard
+## 🛠️ Technologies & Tools
 
-<div align="center">
+**Programming Languages**
 
-| 🎓 Education | 💼 Experience |
-|-------------|--------------|
-| Final Year B.E. AI & ML | Web Development Intern |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-| 📈 CGPA | 📍 Location |
-|---------|------------|
-| **9.22** | Tamil Nadu, India |
+**Frontend Development**
 
-| 🚀 Current Goal | ❤️ Interests |
-|----------------|-------------|
-| Software Engineering Internship | AI • Full Stack • Java |
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-</div>
+**Backend & Databases**
 
-<br>
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
----
+**AI, ML & Development Tools**
 
-## ⚡ Tech Stack
-
-### 💻 Languages
-`☕ Java` `🐍 Python` `⚙️ C` `🔷 C++` `✨ JavaScript`
-
-### 🎨 Frontend
-`🌐 HTML5` `🎨 CSS3` `⚛️ React` `🟣 Bootstrap`
-
-### ⚙️ Backend
-`🌿 Flask`
-
-### 🗄️ Database
-`🍃 MongoDB` `🐬 MySQL`
-
-### 🤖 AI / ML
-`🧠 TensorFlow` `👁️ OpenCV` `✋ MediaPipe`
-
-### 🛠️ Tools
-`🌱 Git` `🐙 GitHub` `💻 VS Code`
----
-# 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%">
-
-## 🌾 Virtual Mandi
-
-**ONDC-inspired Agricultural Marketplace**
-
-A full-stack platform connecting farmers directly with buyers, featuring secure authentication, weather insights, cloud image uploads, and market price comparison.
-
-### ⚙️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=python,flask,mongodb"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Weather_API-0EA5E9?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Agmarknet_API-16A34A?style=for-the-badge"/>
-
-<br><br>
-
-<a href="YOUR_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-## 🤟 Tamil Sign Language Recognition
-
-**Deep Learning • Computer Vision**
-
-Recognizes Tamil Sign Language gestures in real time using deep learning and computer vision for better accessibility.
-
-### ⚙️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge"/>
-
-<br><br>
-
-<a href="YOUR_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="2">
-
-## 🌐 Personal Portfolio
-
-A modern and responsive portfolio website showcasing my projects, skills, certifications, and experience.
-
-### ⚙️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,javascript"/>
-
-<br><br>
-
-<a href="https://deepika-mohansivakumar-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/DeepikaMohansivakumar/Deepika_Mohansivakumar_Portfolio">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-# 💼 Experience
+## 🚀 Selected Projects
 
-<div align="center">
+### 1. Virtual Mandi
+An ONDC-enabled agricultural marketplace designed to connect farmers and buyers through digital commerce.
 
-| 💼 Role | 🏢 Company | 📅 Duration |
-|:--------|:-----------|:-----------:|
-| **Web Development Intern** | **TechCiti Technologies Pvt. Ltd.** | Jun 2025 – Jul 2025 |
+**Technologies:** React.js, Flask, MongoDB, OpenWeather API, Agmarknet API.
 
-</div>
+### 2. CredVerify
+An academic credential verification project exploring AI and blockchain to improve the authenticity and verification of digital certificates.
 
-### Highlights
+**Technologies:** Flask, React, SQLite, SHA-256, Ethereum, Solidity, Web3.py.
 
-- Built responsive web pages using **HTML, CSS, and JavaScript**
-- Improved UI components for a better user experience
-- Worked on debugging, testing, and deployment support
-- Collaborated with the development team on frontend features
+### 3. Tamil Sign Language Detection
+An AI-based project focused on recognising Tamil sign language through computer vision.
 
----
-
-# 🎓 Education
-
-| Qualification | Institution | Score |
-|:-------------|:------------|:-----:|
-| **B.E. Computer Science (AI & ML)** | Paavai Engineering College | **CGPA: 9.22** |
+**Explore my projects:** [GitHub Repositories](https://github.com/DeepikaMohansivakumar?tab=repositories)
 
 ---
 
-# 📜 Certifications
+## 🎓 Education
 
-<div align="center">
+**B.E. Computer Science & Engineering (AI & ML)**  
+Paavai Engineering College | 2023 – 2027
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Java-F89820?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Web_Development-2563EB?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AI_&_Machine_Learning-8B5CF6?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Data_Analytics-0F766E?style=for-the-badge"/>
-
-</div>
-
----
-# 📊 GitHub Analytics
-
-<br>
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DeepikaMohansivakumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeepikaMohansivakumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-</div>
-
-<br><br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DeepikaMohansivakumar&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
-<br><br>
+**CGPA: 9.20**
 
 ---
 
-# 🎯 Current Focus
+## 🤝 Let's Connect
 
-<div align="center">
+I'm interested in connecting with developers, engineers and teams working on meaningful technology.
 
-| 🚀 Currently Learning | 💡 Building |
-|-----------------------|-------------|
-| Java DSA | AI Projects |
-| Spring Boot | Full Stack Applications |
-| React | Portfolio Improvements |
-| System Design | Open Source Ready Projects |
-
-</div>
-
-<br>
+- 💼 LinkedIn: [Deepika Mohansivakumar](https://www.linkedin.com/in/deepika-mohansivakumar/)
+- 🌐 Portfolio: [Visit my portfolio](https://deepika-mohansivakumar-portfolio.vercel.app/)
+- 💻 GitHub: [@DeepikaMohansivakumar](https://github.com/DeepikaMohansivakumar)
+- 📧 Email: deepika.mohansivakumar2006@gmail.com
 
 ---
 
-# 🌟 What Drives Me
-
-<div align="center">
-
-💜 Building software that solves real-world problems
-
-🤖 Exploring Artificial Intelligence & Machine Learning
-
-🌱 Learning something new every day
-
-🚀 Striving to become a better Software Engineer
-
-</div>
-
-<br>
----
-
-# 📬 Let's Connect
-
-<div align="center">
-
-<i>Always open to discussing opportunities, collaborations, and innovative ideas.</i>
-
-<br><br>
-
-<table>
-<tr>
-
-<td align="center" width="180">
-
-### 🌐 Portfolio
-
-Visit my work
-
-<br>
-
-<a href="https://deepika-mohansivakumar-portfolio.vercel.app/">
-
-**🔗 Open Portfolio →**
-
-</a>
-
-</td>
-
-<td align="center" width="180">
-
-### 💼 LinkedIn
-
-Let's connect
-
-<br>
-
-<a href="https://www.linkedin.com/in/deepika-mohansivakumar/">
-
-**🔗 Connect →**
-
-</a>
-
-</td>
-
-<td align="center" width="180">
-
-### 💻 GitHub
-
-Explore my projects
-
-<br>
-
-<a href="https://github.com/DeepikaMohansivakumar">
-
-**🔗 View Profile →**
-
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="180">
-
-### 🧩 LeetCode
-
-Problem Solving
-
-<br>
-
-<a href="https://leetcode.com/u/Deepika_Mohansivakumar/">
-
-**🔗 Visit Profile →**
-
-</a>
-
-</td>
-
-<td align="center" width="180">
-
-### 📧 Email
-
-Let's talk
-
-<br>
-
-<a href="mailto:deepika.mohansivakumar2006@gmail.com">
-
-**📨 Send Email →**
-
-</a>
-
-</td>
-
-<td align="center" width="180">
-
-### 📍 Location
-
-Tamil Nadu, India 🇮🇳
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-### 💜 Thanks for visiting!
-
-<i>Let's build something meaningful together.</i>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=7C3AED"/>
-
-</div>
-
----
+*Building, learning and improving — one project at a time.*
